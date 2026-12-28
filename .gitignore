@@ -1,0 +1,9 @@
+[Bb]in/
+[Oo]bj/
+*.suo
+*.user
+*.pdb
+*.exe.config
+CalcformyLOVE_history.txt
+.vs/
+.vscode/
